@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f32eb91f1423b49a",
+        "id": "e7fe30e633c5b9b2",
         "type": "tabs",
         "children": [
           {
-            "id": "9e1883333f15557b",
+            "id": "787f1e38044363b5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "matematica/legge di potenza.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "legge di potenza"
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -139,11 +134,11 @@
       "audio-recorder:Avvia/ferma registrazione": false
     }
   },
-  "active": "9e1883333f15557b",
+  "active": "787f1e38044363b5",
   "lastOpenFiles": [
+    "matematica/legge di potenza.md",
     "matematica/statistica/bootstrapping.md",
     "matematica/statistica/bande di confidenza.md",
-    "matematica/legge di potenza.md",
     "ciao.md",
     "matematica/statistica/energy distance.md",
     "varie/ISO TS 18571.md",
