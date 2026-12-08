@@ -1,4 +1,5 @@
-È chiamato anche Additive White Gaussian Noise (AWGN) ed è una forma di data aumentation e [regolarizzazione](regolarizzazione.md) principalmente usata per dati sequenziali e/o serie temporali, cioè dati dove l'ordine dei dati è rilevante.
+È chiamato anche Additive White Gaussian Noise (AWGN) ed è una forma di data aumentation.
+Nasce nelle immagini ma si può applicare sostanzialmente a tutto.
 # Obiettivo
 Aumentare la robustezza del modello su dati ottenuti da sensori non perfetti, rumori dell'ambiente o rumore ad alta frequenza.
 # Cosa perturbare
@@ -6,7 +7,7 @@ Dipende dal tipo di sensore.
 Se l'unico sensore non affidabile è quello dell'input, mentre quello del target è considerato perfetto, allora possiamo valutare di agire solo sull'input in modo che la rete impari a filtrare solo quello.
 # Varianti
 Ci sono varie formule e ognuna è diversa a seconda dei dati che stiamo elaborando.
-Prendiamo come esempio un dato $x\in\mathbb{R}^{T\times C}$, dove $T$ è la lunghezza della sequenza e $C$ è il numero di canali/features.
+Prendiamo come esempio una serie temporale $x\in\mathbb{R}^{T\times C}$, dove $T$ è la lunghezza della sequenza e $C$ è il numero di canali/features.
 ##### Channel-scaled
 $$x_{\text{noisy}}[t, c] = x[t, c] + \epsilon[t, c] \cdot \sigma_c \cdot \eta$$
 - $x[t,c]$ rappresenta l'input del canale $c$-esimo al tempo $t$-esimo.
