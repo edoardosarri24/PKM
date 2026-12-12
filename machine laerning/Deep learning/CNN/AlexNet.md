@@ -9,14 +9,6 @@ Prende in input immagini RGB di 227x227x3. È composta poi da 8 layer:
 - Activation function
 	Dopo ogni convoluzione e ogni hiddel layer del MLP si applica l'activation function [ReLU](Neurone%20artificiale.md#ReLU).
 	Permette una velocità di addestramento 6x rispetto alla [sigmoide](Neurone%20artificiale.md#Sigmoid).
-# Overfitting
-Nonostante la convoluzioni riduca il numero dei parametri grazie ai pesi condivisi, AlexNet deve ancora allenare circa 60M di parametri. Questo ovviamente porta al fenomeno dell'overfitting, anche se il dataset ha moltissimi samples.
-Per ridurre il problema dell'overfitting si utilizzano due tecniche di regolarizzazione:
-- [Data augmentation](Tecniche%20CNN.md#Data%20augmentation)
-- [Dropout](Tecniche%20CNN.md#Dropout)
-- Ensable
-	Alex per ridurre la varianza ha addestrato più modellisuigli stessi dati e poi ha fatto un ensamble.
-	Ad esempio addestriamo lo stesso modello per 2 volte (solitamente 5 è un buon numero) e usiamo SGD con due seed diversi (usando lo stesso seed il random generator genera li stessi minibatch durante l’addestramento) per calcolare i batch casualmente e poi facciamo un ensamble.
 # Considerazioni
 ##### Trick
 - Momentum

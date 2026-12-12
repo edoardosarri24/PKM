@@ -1,0 +1,3 @@
+Si tratta di una tecnica di [data augmentation](data%20augmentation.md) per [time series](time%20series.md). L'idea è quella di scomporre la serie in più parti, perturbarle (una o più) per poi ottenre un nuova sample.
+# STL
+Uno degli esempi più usati è la Seasonal and Trend decomposition using Loess. Si divide il segnale in $x_{t} = \tau_{t} + s_{t} + r_{t}$, dove $\tau_{t}$ rappresenta il trend, $s_{t}$ rappresenta la periodo e $r_{t}$ è il segnale rimanente.

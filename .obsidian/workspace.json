@@ -4,56 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "9502596376574136",
+        "id": "a8b92b5fffdc2358",
         "type": "tabs",
         "children": [
           {
-            "id": "ef4aba5376e87f3d",
+            "id": "b99ea7b24a082699",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "machine laerning/data aumentation/mixup.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "mixup"
-            }
-          },
-          {
-            "id": "561d53d416a6080a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "machine laerning/data aumentation/test-time augmentation.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "test-time augmentation"
-            }
-          },
-          {
-            "id": "e074f57885b1902a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "machine laerning/Deep learning/Affidabilità/Out Of Distribution (OOD).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Out Of Distribution (OOD)"
+              "title": "Nuova scheda"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -125,7 +89,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "machine laerning/metriche/metriche supervisionato.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,37 +133,44 @@
       "audio-recorder:Avvia/ferma registrazione": false
     }
   },
-  "active": "561d53d416a6080a",
+  "active": "b99ea7b24a082699",
   "lastOpenFiles": [
-    "machine laerning/data aumentation/data augmentation.md",
-    "machine laerning/data aumentation/test-time augmentation.md",
-    "machine laerning/data aumentation/features space.md",
-    "machine laerning/data aumentation/erasing.md",
-    "machine laerning/data aumentation/mixup.md",
-    "machine laerning/data aumentation/white gaussian noise.md",
-    "machine laerning/data aumentation/random crop.md",
-    "machine laerning/Deep learning/Affidabilità/Out Of Distribution (OOD).md",
-    "machine laerning/regolarizzazione.md",
+    "varie/DTW.md",
+    "varie/soft DTW.md",
+    "Software Engineering/Pattern/Design pattern/Static factory method.md",
+    "Software Engineering/coding/dinamic programming.md",
+    "machine laerning/regolarizzazione/data aumentation/time series.md",
+    "machine laerning/regolarizzazione/data aumentation/time warping.md",
+    "machine laerning/labeling.md",
     "varie/Presentation.md",
-    "matematica/legge di potenza.md",
-    "matematica/statistica/bootstrapping.md",
-    "matematica/statistica/bande di confidenza.md",
-    "ciao.md",
-    "matematica/statistica/energy distance.md",
-    "varie/ISO TS 18571.md",
+    "reinforcement learning/equazione di Bellman.md",
+    "Software Engineering/coding/gemini.md",
+    "reinforcement learning/markov decision process.md",
+    "reinforcement learning/value function.md",
+    "reinforcement learning/altro punto di vista/Dinamic programming.md",
+    "machine laerning/regolarizzazione/regolarizzazione.md",
+    "machine laerning/Deep learning/CNN/Tecniche CNN.md",
+    "machine laerning/regolarizzazione/dropout.md",
+    "machine laerning/regolarizzazione/ensamble.md",
+    "machine laerning/regolarizzazione/early stopping.md",
+    "machine laerning/Deep learning/CNN/File/weight regularization.png",
+    "machine laerning/Deep learning/CNN/AlexNet.md",
+    "NLP/LLM/transformers.md",
     "CORA.md",
-    "varie/coefficiente di determinazione lineare.md",
-    "Software Engineering/backend/backend.md",
+    "machine laerning/file/regola decision tree.png",
+    "machine laerning/Decision tree.md",
+    "machine laerning/file/linearità decision tree.jpeg",
+    "machine laerning/file/distribuzione nella risk empirical minimizzation.png",
+    "machine laerning/regolarizzazione",
+    "machine laerning/loss function.md",
+    "matematica/statistica/distribuzioni/distribuzione di Laplace.md",
+    "matematica/statistica/distribuzioni/file/distribuzione binomiale.png",
+    "matematica/statistica/distribuzioni/file/PDF Laplace_distribution_pdf.png",
+    "matematica/statistica/distribuzioni/distribuzione binomiale.md",
+    "matematica/statistica/distribuzioni/processo di arrivo di Poisson.md",
     "varie",
-    "Software Engineering/backend/frontend.md",
-    "Software Engineering/backend/linguaggi e framework/linguaggi.md",
-    "dependability/dependability.md",
-    "dependability/fault error failure chain.md",
-    "dependability/fault tollerance.md",
-    "dependability/attributi.md",
-    "dependability/conformità.md",
     "machine laerning/metriche",
-    "machine laerning/data aumentation",
+    "machine laerning/regolarizzazione/data aumentation",
     "modelli formali/OMG/Unified Modeling languages/File/Activity diagram - Dati.png",
     "modelli formali/OMG/Unified Modeling languages/File/Sequence diagram - alt e opt.png",
     "risorse/paper/real time/a survey of probabilistic timing analysis techniques for real-time systems.pdf",
@@ -209,15 +179,8 @@
     "Real time/scheduling/file/demand bound function for EDF.png",
     "Real time/scheduling/file/Cyclic executive scheduling timer.png",
     "risorse/libri/Programming Embedded Systems in C and C++.pdf",
-    "sistemi operativi/memoria/file/famiglie.png",
     "sistemi operativi/embedded",
     "risorse/paper/real time/analytical approximations in probabilistic analysis of real time systems copia.pdf",
-    "risorse/paper/real time/Measuring_the_Performance_of_Schedulability_Tests.pdf",
-    "Software Engineering/coding/C++/file/Diamond_Inheritance_Problem.jpg",
-    "Reti/File/NFV architeccture.png",
-    "Reti/File/Figura 3.8.png",
-    "Reti/IoT/file/ETSI atchitecture NFV.png",
-    "sistemi operativi/virtualizzazione/file/hypervisor type.png",
     "Senza nome.canvas"
   ]
 }

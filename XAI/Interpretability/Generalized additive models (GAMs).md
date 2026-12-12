@@ -16,7 +16,7 @@ Il problema che si può osservare è che il modello non osserva relazioni tra pi
 Nella versione base è vero, ma questo si può implementare facendo si che ogni shape function agisca anche su più variabili; in questo caso il modello si può definire come $y=g(\sum_{k=1}^Pf_k(x_k)+\sum_{k_1=1}^P\sum_{k_2=k_1+1}f_{k_1k_2}(x_{k_1},x_{k_2}))$. Il problema nasce se le possibili coppie sono troppe; in questo caso si usa un iperparametro che agisca sul numero massimo di coppie analizzate; queste saranno scelte tramite una qualche euristica.
 Se però osserviamo molte variabili (solitamente già per più di due), allora perdiamo l'interpretabilità del modello.
 # Explainable Boosting Machine
-Una specifica implementazione delle GAMs sono le Explainable Boosting Machine (EBM), dove ogni $f_i$ è un ensamble di [alberi di decisione](Decision%20tree.md) aaddestratitramite una tecnica di [gradient boosting](Ensamble.md#Gradient%20boosting).
+Una specifica implementazione delle GAMs sono le Explainable Boosting Machine (EBM), dove ogni $f_i$ è un ensamble di [alberi di decisione](Decision%20tree.md) aaddestratitramite una tecnica di [gradient boosting](ensamble.md#Gradient%20boosting).
 ![EBM training](EBM%20training.png)
 Se consideriamo una regressione, l'algoritmo che apprende una EBM è:
 - $f_j=0$ per ogni features $j$. Stiamo mettendo a 0 tutte le predizioni sulle singole features.

@@ -1,4 +1,4 @@
-È una forma di data aumentation e [regolarizzazione](regolarizzazione.md).
+È una forma di [data augmentation](data%20augmentation.md).
 # Obiettivo
 Aumentare la robustezza del modello rispetto alle variazioni del segnale o all'intensità dell'evento.
 # Cosa perturbare

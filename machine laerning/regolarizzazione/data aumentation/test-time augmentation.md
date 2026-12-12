@@ -1,4 +1,4 @@
-Con Test-Time Augmentation (TTA) intendiamo usare le stesse tenciche di [data augmentation](data%20augmentation.md) usate nel training per predurre più sample di test correlati a quello di test, e fare una media di qualche tipo su tutti i risultati.
+Con Test-Time Augmentation (TTA) intendiamo usare le stesse tecniche di [data augmentation](data%20augmentation.md) usate nel training per predirre più sample di test correlati a quello di test, e fare una media di qualche tipo su tutti i risultati.
 Possiamo vederla come fare un ensable di modelli.
 # Conseguenze
 - Per task in real-time questo potrebbe essere un problema: i tempi di inferenza, a meno di parallelizzazione si allungano in modo proporzionale a quanti sample generiamo.
