@@ -148,7 +148,10 @@
     "middlebox",
     "switch",
     "interrupt",
-    "aumentation"
+    "aumentation",
+    "derivabilità",
+    "Machine",
+    "Schedasticità"
   ],
   "promptDelete": false,
   "pdfExportSettings": {

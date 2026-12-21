@@ -1,4 +1,4 @@
-Dopo l'uscita di [AlexNet](AlexNet.md) la Visual Geometry Group (VGG) dell'università di Oxford ha perfezionato il lavoro di Alex lavorando sugli iperparametri della [CNN](Convolutional%20neural%20network%20(CNN).md) proposta da Alex.
+Dopo l'uscita di [AlexNet](AlexNet.md) la Visual Geometry Group (VGG) dell'università di Oxford ha perfezionato il lavoro di Alex lavorando sugli iperparametri della [CNN](Convolutional%20neural%20network.md) proposta da Alex.
 Hanno definito delle reti più profonde rispetto agli 8 layer di AlexNet, in particolare VGG16 e VGG19 che mostrarono come avere reti più profonde migliorava le prestazioni.
 # Architettura
 Le VGGnet sono AlexNet-like, ma definiscono uno standard di parametri. Il numero di layer varia da rete a rete, ma le più famose sono le VGG16 (16 layer) e VGG19 (19 layer):

@@ -1,4 +1,4 @@
-w	È una [CNN](Convolutional%20neural%20network%20(CNN).md) nata nel 2012, ed ha segnato la storia nell'immage recognition. Si basa sul database Imagenet.
+w	È una [CNN](Convolutional%20neural%20network.md) nata nel 2012, ed ha segnato la storia nell'immage recognition. Si basa sul database Imagenet.
 # Architettura
 ![architettura alexnet 2](architettura%20alexnet%202.jpg)
 Prende in input immagini RGB di 227x227x3. È composta poi da 8 layer:

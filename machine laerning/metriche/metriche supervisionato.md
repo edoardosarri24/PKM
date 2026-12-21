@@ -28,7 +28,7 @@ Si usa nella classificazione sbilanciata.
 # Regressione
 In questo campo è più complesso perché molto dipende dalla natura del problema. Spesso per problemi non banali metriche custom sono la cosa migliore.
 ##### Le classiche
-Tra le più usate abbiamo la [MAE](loss%20function.md#Mean%20Absolute%20Error%20(MAE)) e la [MSE](loss%20function.md#Mean%20Squared%20Erroe%20(MSE)) (o la sua versione sotto radice). Spesso ha senso confrontarle tra loro (e.g. tramite il rapport $\frac{RMSE}{MAE}$):
+Tra le più usate abbiamo la [mean absolute error](mean%20absolute%20error.md) e la [MSE](sum%20of%20squere%20error.md) (o la sua versione sotto radice). Spesso ha senso confrontarle tra loro (e.g. tramite il rapport $\frac{RMSE}{MAE}$):
 - Se $MAE\approx RMSE$ allora vuol dire che gli errori sono distributi uniformemente tra tutti i campioni.
 - Se $MAE < RMSE$ allora ci sono momenti in cui il modello predice bene, ma ci sono dati per cui fa più fatica. Questo è dovuto alla qudraticità della RMSE.
 ##### Coefficiente di determinazione

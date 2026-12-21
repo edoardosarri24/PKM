@@ -3,6 +3,8 @@ Ci sono anche altre tecniche che non si basano sulla geometria della curve, come
 ##### Non linearità
 Un warping lineari è uno sfasamento temporale dove il rapporto di scala tra le due serie è mantenuto sempre costante: A procede di due campioni alla volta, mentre B di solo uno.
 La velocità dei segnali in una serie temporale però può differire a seconda del tempo; in questo caso serve una trasformazione non lineare: in qualche punto dovremmo velocizzare A, in altri B e nei vari punti anche con magnitudini diverse.
+##### Loss
+La loss [DILATE](DILATE.md) si basa su [soft DTW](soft%20DTW.md) per definire uno scenario in cui si usa DTW come loss.
 ##### Risorse
 - [Paper originale](https://ieeexplore.ieee.org/abstract/document/1163055?casa_token=4MqJ-C8RCeEAAAAA:NqUa6OI54refaaZ3q7zMjJLsmU2qhWDV5xSKG0pQ4v7QTM6QVk0TgHWNRMaA6d86rz33LuE)
 # Algoritmo
@@ -18,9 +20,9 @@ L'algoritmo si basa sulla [dinamic programming](Software%20Engineering/coding/di
 - Si deve trovare il percorso minimo da $(1,1)$ a $(I,J)$ attraversando la griglia.
 - Per calcolare il costo cumulato nella casella $(i,j)$, basta guardare alle tre caselle precedenti ammissibili $(i-1, j-1)$, $(i-1, j)$ e $(i, j-1)$ e scegliere il minimo costo cumulato e sommare il contributo locale pesato.
 ##### Risultato
-Alla fine avrò un percorso da da $(1,1)$ a $(I,J)$: ogni volta che non mi sono mosso in diagonale ho eseguito l'operazione di warping, comprimendo una delle due serie.
+Alla fine avrò un percorso da $(1,1)$ a $(I,J)$: ogni volta che non mi sono mosso in diagonale ho eseguito l'operazione di warping, comprimendo una delle due serie.
 Il fatto che in istanti di tempo $k$ diversi (e.g., $k_{5}$ e $k_{12}$) mi possa muovere in direzioni diverse è il risultato della non linearità: applico una scala diversa in istanti di tempo diversi.
-# Vincoli
+##### Vincoli
 L'algoritmo DTW impone determinati vincoli:
 - Monotonicità
 	Il tempo non può tornare indietro. Questo vuol dire che nella tebella ci possiamo muovere solo a destra, in basso o in diagone in basso a destra.
@@ -32,3 +34,8 @@ L'algoritmo DTW impone determinati vincoli:
 - Slope Constraint
 	Limita la pendenza locale del percorso: non possiamo fare troppi passi consecutivi lungo un solo asse.
 	Questo modella il concetto per cui non possiamo "accelerare" o "fermare" troppo una serie rispetto all'altra, perché finiremmo per deformare eccessivamente un evento
+# Conseguenze
+Possiamo capire come le due serie sono allineate o hanno una forma simile osservando:
+- $A^*$ sulla diagonale $\implies$ Non c'è sfasamento temporale, cioè il tempo è giusto ma non l'altezza dei valori.
+- Il costo lungo $A^*$ uguale a zero $\implies$ Le due serie dopo l'allineamento hanno gli stessi valori punto punto, cioè la forma è esattamente la stessa.
+- Entrambe le condizioni vere $\implies$ Le due serie sono identiche.

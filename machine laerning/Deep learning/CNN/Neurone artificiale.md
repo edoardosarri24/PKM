@@ -5,7 +5,7 @@ Il suo funzionamento è molto semplice: gli input (vettore) vengono moltiplicati
 Il neurone applica una funzione che è lineare a meno dall'activation function. Se questa è non lineare allora l'operazione nel suo complesso è non lineare. È utile quando si voglio apprendere relazione nei dati che non sono lineari.
 ##### Saturazione
 Una funzione di attivazione è saturante quano ilsuo valore negli estremi è poco suscettibile (o non lo è affatto) alle variazioni degli input.
-Se consideriamo la [sigmoide](Neurone%20artificiale.md#Sigmoid) e ne calcoliamo la derivata vediamo che questa ha valore massimo quando $x=0$ e tende a 0 quando $x\to\pm\infty$. S e invece consideriamo la [ReLU](Neurone%20artificiale.md#ReLU) vediamo che la derivate è costante a 1 se $x>0$ e nulla se $x<0$. Quando aggiorniamo i pesi in una [CNN](Convolutional%20neural%20network%20(CNN).md) usando [GD](Gradient%20descent.md), se abbiamo gradienti tendenti a 0 allora la l'aggiornamento dei pesi avverrà molto lentamente, soprattutto nei primi layer.
+Se consideriamo la [sigmoide](Neurone%20artificiale.md#Sigmoid) e ne calcoliamo la derivata vediamo che questa ha valore massimo quando $x=0$ e tende a 0 quando $x\to\pm\infty$. S e invece consideriamo la [ReLU](Neurone%20artificiale.md#ReLU) vediamo che la derivate è costante a 1 se $x>0$ e nulla se $x<0$. Quando aggiorniamo i pesi in una [CNN](Convolutional%20neural%20network.md) usando [GD](Gradient%20descent.md), se abbiamo gradienti tendenti a 0 allora la l'aggiornamento dei pesi avverrà molto lentamente, soprattutto nei primi layer.
 
 ##### Funzioni
 Le activation function più note sono:
@@ -24,7 +24,7 @@ Non è una sfunzione saturante come la sigmoide, perché i valori grandi non ven
 ##### Softmax
 È definita come $\sigma(x_i)=\tfrac{e^{x_i}}{\sum_i e^{x_i}}$.
 In pratica è una normalizzazione con l'obiettivo di ottenere un vettore di probabilità. Invece che usare il valore normale si usa l'esponenziale per dare una spinta al più probabile.
-È usata soprattutto nell'ultimo layer delle [CNN](Convolutional%20neural%20network%20(CNN).md) nei problemi multi classe. Trasforma un vettore di valori reali in un vettore di distribuzione delle probabilità; infatti la somma dei valori del vettore di output è 1.
+È usata soprattutto nell'ultimo layer delle [CNN](Convolutional%20neural%20network.md) nei problemi multi classe. Trasforma un vettore di valori reali in un vettore di distribuzione delle probabilità; infatti la somma dei valori del vettore di output è 1.
 In relatà non fa proprio questo, perché tende a essere overconfidence: mette quasi tutte le probabilità a zero tranne qualcuna che è molto alta.
 ##### ExU
 È definita come $\sigma(x)=e^w(x-b)$.

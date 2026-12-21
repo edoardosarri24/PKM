@@ -1,0 +1,7 @@
+La structural risk minimization è il passo in avanti della [empirical risk minimization](empirical%20risk%20minimization.md): introduciamo infatti anche la conoscenza della prior $P(W)$ definita nella [regola di Bayes](bayes.md#Machine%20Learning); trascuriamo comunque la complessità della costante di normalizzazione.
+# Maximum A Posteriori
+L'idea, come nel [MLE](empirical%20risk%20minimization.md#Maximum%20Likelihood%20Estimator), è che in MAP il modello sia ancora un probabilità $Pr[y|x]$, dove scegliamo la famiglia della likelihood (e.g., [gaussiana](distribuzione%20gaussiana.md) per $y\in\mathbb{R}$, Bernoulli per $y\in\{0,1\}$) i cui parametri sono predetti dalla rete $f[x_i, \theta]$.
+A differenza dell'MLE qui includiamo anche una prior $Pr[\theta]$ sui pesi $\theta$ della rete per esprimere una preferenza a priori (e.g., favorire pesi piccoli per evitare l'overfitting).
+Supponendo i campioni iid otteniamo $\displaystyle\hat{\theta}=\arg\max_{\theta}\left[ \left(\prod_{i\in I}Pr[y_{i}|f[x_{i},\theta]]\right) \cdot Pr[\theta] \right]=\arg\max_{\theta}\left[ \sum_{i\in I}\log[Pr[y_{i}|f[x_{i},\theta]]] + \log[Pr[\theta]] \right]$.
+
+Siccome vogliamo minimizzare l'errore, invertiamo il segno e otteniamo la minimizzazione della negative log-likelihood regolarizzata $\displaystyle\hat{\theta}=\arg\min_{\theta}\left[ \sum_{i\in I}-\log[Pr[y_{i}|f[x_{i},\theta]]] - \log[Pr[\theta]] \right]=\displaystyle\arg\min_{\theta}[L[\theta]]$.

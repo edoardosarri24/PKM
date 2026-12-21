@@ -4,17 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "a8b92b5fffdc2358",
+        "id": "d28ea4680ebe03d9",
         "type": "tabs",
         "children": [
           {
-            "id": "b99ea7b24a082699",
+            "id": "39cc39594dc6b4cc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "matematica/equazioni differenziali/problema differenziale.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "title": "problema differenziale"
             }
           }
         ]
@@ -89,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "EDO e PDE.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,41 +139,47 @@
       "audio-recorder:Avvia/ferma registrazione": false
     }
   },
-  "active": "b99ea7b24a082699",
+  "active": "39cc39594dc6b4cc",
   "lastOpenFiles": [
-    "varie/DTW.md",
-    "varie/soft DTW.md",
-    "Software Engineering/Pattern/Design pattern/Static factory method.md",
-    "Software Engineering/coding/dinamic programming.md",
-    "machine laerning/regolarizzazione/data aumentation/time series.md",
-    "machine laerning/regolarizzazione/data aumentation/time warping.md",
-    "machine laerning/labeling.md",
-    "varie/Presentation.md",
-    "reinforcement learning/equazione di Bellman.md",
-    "Software Engineering/coding/gemini.md",
-    "reinforcement learning/markov decision process.md",
-    "reinforcement learning/value function.md",
-    "reinforcement learning/altro punto di vista/Dinamic programming.md",
-    "machine laerning/regolarizzazione/regolarizzazione.md",
-    "machine laerning/Deep learning/CNN/Tecniche CNN.md",
-    "machine laerning/regolarizzazione/dropout.md",
-    "machine laerning/regolarizzazione/ensamble.md",
-    "machine laerning/regolarizzazione/early stopping.md",
+    "machine laerning/physics informed machine learning.md",
+    "matematica/equazioni differenziali/problema differenziale.md",
+    "matematica/equazioni differenziali/equazione differenziale.md",
+    "matematica/equazioni differenziali/operatori vettoriali.md",
+    "matematica/campo.md",
+    "matematica/equazioni differenziali/ODE.md",
+    "matematica/equazioni differenziali/PDE.md",
+    "EDO e PDE.md",
+    "matematica/equazioni differenziali",
+    "matematica/legge di potenza.md",
+    "matematica/coefficiente binomiale.md",
+    "matematica/Algebra lineare.md",
+    "machine laerning/multi-task learning/multi-task learning.md",
+    "corso_di_modellazione_bayesiana_e_incertezza_nel_deep_learning.md",
+    "machine laerning/Deep learning/CNN/Convolutional neural network.md",
+    "machine laerning/multi-task learning/grad norm.md",
+    "machine laerning/multi-task learning/PCGrad.md",
+    "machine laerning/multi-task learning/omoscehdastic weight.md",
+    "machine laerning/uncertanty.md",
+    "machine laerning/loss/loss function.md",
+    "machine laerning/file/PIML scenario.png",
+    "machine laerning/multi-task learning",
+    "machine laerning/Deep learning/Self-supervised learning/Spatial contetx prediction.md",
+    "machine laerning/Deep learning/Self-supervised learning/Semantica dall'arco temporale.md",
+    "machine laerning/Deep learning/Self-supervised learning/Image Quality Assessment (IQA).md",
+    "machine laerning/Deep learning/Self-supervised learning/Self supervised learning.md",
+    "multiagent system/multi objective MAS/multi obiettivo in MAS.md",
+    "multiagent system/multi objective MAS/coordination/task.md",
+    "Software Engineering/empirical SE/empirical vs rationalist.md",
+    "machine laerning/loss",
+    "varie/file/ISO 18571.png",
+    "varie/file",
     "machine laerning/Deep learning/CNN/File/weight regularization.png",
-    "machine laerning/Deep learning/CNN/AlexNet.md",
-    "NLP/LLM/transformers.md",
-    "CORA.md",
     "machine laerning/file/regola decision tree.png",
-    "machine laerning/Decision tree.md",
     "machine laerning/file/linearità decision tree.jpeg",
     "machine laerning/file/distribuzione nella risk empirical minimizzation.png",
     "machine laerning/regolarizzazione",
-    "machine laerning/loss function.md",
-    "matematica/statistica/distribuzioni/distribuzione di Laplace.md",
     "matematica/statistica/distribuzioni/file/distribuzione binomiale.png",
     "matematica/statistica/distribuzioni/file/PDF Laplace_distribution_pdf.png",
-    "matematica/statistica/distribuzioni/distribuzione binomiale.md",
-    "matematica/statistica/distribuzioni/processo di arrivo di Poisson.md",
     "varie",
     "machine laerning/metriche",
     "machine laerning/regolarizzazione/data aumentation",
@@ -175,12 +187,6 @@
     "modelli formali/OMG/Unified Modeling languages/File/Sequence diagram - alt e opt.png",
     "risorse/paper/real time/a survey of probabilistic timing analysis techniques for real-time systems.pdf",
     "risorse/paper/real time/critical instant for Probabilistic timing uarantees refuted and revisited.pdf.pdf",
-    "risorse/paper/real time/analytical approximations in probabilistic analysis of real time systems.pdf",
-    "Real time/scheduling/file/demand bound function for EDF.png",
-    "Real time/scheduling/file/Cyclic executive scheduling timer.png",
-    "risorse/libri/Programming Embedded Systems in C and C++.pdf",
-    "sistemi operativi/embedded",
-    "risorse/paper/real time/analytical approximations in probabilistic analysis of real time systems copia.pdf",
     "Senza nome.canvas"
   ]
 }

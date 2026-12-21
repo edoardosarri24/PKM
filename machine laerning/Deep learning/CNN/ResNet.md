@@ -1,4 +1,4 @@
-Le residual net sono delle [CNN](Convolutional%20neural%20network%20(CNN).md) che hanno risolto il problema per cui aggiungere layer e andare più in profondità peggiorava le prestazioni.
+Le residual net sono delle [CNN](Convolutional%20neural%20network.md) che hanno risolto il problema per cui aggiungere layer e andare più in profondità peggiorava le prestazioni.
 I problemi maggiori delle reti molto profonde, oltre alla memoria non infinita delle GPU, sono quelli del vanishing gradient e dell'arrestarsi su certo minimi locali.
 # Residual block
 ![resisual block](resisual%20block.png)

@@ -4,8 +4,6 @@ La probabilità condizionata serve a stabilire la probabilità di un evento dato
 Se le variabili sono indipendenti allora abbiamo, ma queste sono indipendenti allora abbiamo $P(A\mid B) = P(A)$.
 # Probabilità congiunta
 C'è una relazione tra la probabilità condizionata e congiunta che deriva dalla definizione: $P(A,B)=P(A|B)P(B)$.
-# Formula di Bayes
-Permette di invertire la condizione di una probabilità condizionata come $P(A \mid B) = \frac{P(B \mid A)  P(A)}{P(B)}$.
 # Chain rule
 Serve per scomporre in più parti una probabilità condizionata su più eventi: la probabilità che tutti gli eventi accadano contemporaneamente è uguale al prodotto delle probabilità di ogni singolo evento condizionato solo a quelli che lo precedono; con questa idea si impone un ordine (non importa quale sia) negli eventi.
 In particolare si ha $P(A_1, A_2, \dots, A_n) = \prod_{i=1}^{n} P(A_i \mid A_1, A_2, \dots, A_{i-1})$.

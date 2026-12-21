@@ -1,4 +1,4 @@
-Sono tecniche da usare nell'addestramento e sui dati per far funzionare le cose con le [Convolutional neural network](Convolutional%20neural%20network%20(CNN).md).
+Sono tecniche da usare nell'addestramento e sui dati per far funzionare le cose con le [Convolutional neural network](Convolutional%20neural%20network.md).
 # Normaliation layer
 Se tramite la normalizzazione si controlla la scala dell'input, la batch normalizzation mitiga i problemi in cui i dei layer interni sono su scale troppo diverse.
 Quando un layer produce delle features si calcola la loro media e varianza, si normalizzano sottraendo tale media e dividendo per tale varianza e si passano al layer successivo: $\hat{x}=\tfrac{x-\mu}{\sigma}$, dove $\mu=\tfrac{1}{d_h}\sum_{i=1}^{d_h}x_i$ e $\sigma=\sqrt{\tfrac{1}{d_h}\sum_{i=1}^{d_h}(x_i-\mu)^2}$, dove $d_h$ è la dimensione del layer.
