@@ -7,7 +7,7 @@ La loss è una loss composita: $\mathcal{L}_{DILATE}(\hat{y}, y^*) = \alpha \mat
 È l'implementazione di [soft DTW](soft%20DTW.md). Viene usato il valore trovare da DTW come metrica. La matrice di costi è definita in modo quadratico.
 Questo termine ci dice quanto sono vicine le forme due curve. Dovendo deformare il tempo però perde l'informazione su quando è avvenuto l'evento.
 ##### $\mathcal{L}_{temporal}$
-È la loss che permette di penalizzare sforzi eccessivi di DTW per allineare i segnali, cioè di cogliere differenze temporali.
+È la loss che permette di penalizzare sforzi eccessivi di DTW per allineare i segnali, cioè di cogliere differenze temporali. È importante perché se la rete deve predirre la serie temporale non si deve solo prendere la forma, ma anche l'istante temporale in cui avviene l'evento.
 È ottenuta dopo aver calcolato l'allineamento ottimo: si trasformano i pesi dell'allineamento in $\{0,1\}$, dove 1 è dove passa tale percorso; si moltiplica tale nuova matrice per $\Omega(h,j) = \frac{1}{k^2}(h-j)^2$, una matrice di costo che penalizza maggiormente i percorsi che si allontano dalla diagonale principale.
 # Conseguenze
 - Magnitude di ISO18571
@@ -19,4 +19,4 @@ Questo termine ci dice quanto sono vicine le forme due curve. Dovendo deformare 
 	- Banda di Sakoe-Chiba
 		È la banda massima che DTW può applicare. Questa non esiste in DILATE, ma è simulata dal contributo di $\mathcal{L}_{temporal}$: in pratica diciamo che vogliamo predirre una curva che minimizza dalla truth la distanza ma che non deve essere mossa troppo per ottenere questo.
 - Allineamento ai picchi
-	In alcune applicazioni (e.g., impatti) potrebbe essere necessario allineare bene i picchi e dare meno importanza a come allineano valori vicini a 0. Per fare questo potremmo modificare la matrice $\Omega$ e definirla come $\Omega_{\text{impact}}(h, j) = w(y^*_j) \cdot \frac{(h - j)^2}{k^2}$, dove $w(y_{j}^*)$ è una qualche informazione sul valore $j$-eismo della serie temporale (e.g., la sua ampiezza).
+	In alcune applicazioni (e.g., impatti) potrebbe essere necessario allineare bene i picchi e dare meno importanza a come si allineano valori vicini a 0. Per fare questo potremmo modificare la matrice $\Omega$ e definirla come $\Omega_{\text{impact}}(h, j) = w(y^*_j) \cdot \frac{(h - j)^2}{k^2}$, dove $w(y_{j}^*)$ è una qualche informazione sul valore $j$-eismo della serie temporale (e.g., la sua ampiezza).

@@ -1,15 +1,15 @@
-Un campo è una funzione definita su $\Omega\in\mathbb{R}^d$ il cui codominio è un oggetto geometrico/algebrico.
+Un campo è una funzione definita su $\Omega\in\mathbb{R}^n$ il cui codominio è un oggetto geometrico/algebrico.
 Si dice che $x\in \Omega$ è un punto dello spazio anche se, essendo uno spazio in più dimensioni, alla fine è un vettore.
 # Tipi
 Ci sono due tipi di campo
 ##### Scalare
 Un campo $u$ è scalare se $u:\Omega\to\mathbb{R}$, cioè se $u$ è una funzione che associa a un punto dello spazio uno scalare.
 ##### Vettoriale
-Un campo $v$ è scalare se $v:\Omega\to\mathbb{R}^d$, cioè se $v$ è una funzioni che associa a un punto dello spazio un vettore.
+Un campo $v$ è scalare se $v:\Omega\to\mathbb{R}^m$, cioè se $v$ è una funzioni che associa a un punto dello spazio un vettore.
 # Matrice Jacobiana
-La matrice Jacobiana di un campo vettoriale $\mathbf{v}:\Omega\subseteq\mathbb{R}^d\to\mathbb{R}^d$ (possiamo vedere il campo come $\mathbf{v}=(v_{1},\cdots,v_{d})$ con $v_{i}$ campo scalare) in un punto $\mathbf{x}\in\mathbb{R}^d$ è una tabella $\mathbb{R}^{d\times d}$ definita come $J_{\mathbf{v}} = \begin{pmatrix} \frac{\partial v_1}{\partial x_1} & \frac{\partial v_1}{\partial x_2} & \cdots & \frac{\partial v_1}{\partial x_d} \\ \frac{\partial v_2}{\partial x_1} & \frac{\partial v_2}{\partial x_2} & \cdots & \frac{\partial v_2}{\partial x_d} \\ \vdots & \vdots & \ddots & \vdots \\ \frac{\partial v_d}{\partial x_1} & \frac{\partial v_d}{\partial x_2} & \cdots & \frac{\partial v_d}{\partial x_d} \end{pmatrix}$, dove:
-- Ogni riga è il [gradiente](operatori%20vettoriali.md#Gradiente) di ogni campo scalare che compone il campo vettoriale.
-- Ogni colonna è la derivata parziale del campo vettoriale $\mathbf{v}$ lungo una direzione.
+La matrice Jacobiana di un campo vettoriale $\mathbf{v}:\Omega\subseteq\mathbb{R}^m\to\mathbb{R}^n$ in un punto $\mathbf{x}\in\mathbb{R}^n$ è una tabella $\mathbb{R}^{n\times m}$ definita come $J_{\mathbf{v}} = \begin{pmatrix} \frac{\partial v_1}{\partial x_1} & \frac{\partial v_1}{\partial x_2} & \cdots & \frac{\partial v_1}{\partial x_n} \\ \frac{\partial v_2}{\partial x_1} & \frac{\partial v_2}{\partial x_2} & \cdots & \frac{\partial v_2}{\partial x_n} \\ \vdots & \vdots & \ddots & \vdots \\ \frac{\partial v_m}{\partial x_1} & \frac{\partial v_m}{\partial x_2} & \cdots & \frac{\partial v_m}{\partial x_n} \end{pmatrix}$, dove:
+- Ogni riga è il [gradiente](operatori%20vettoriali.md#Gradiente) di ogni campo scalare che compone il campo vettoriale, cioè il gradiente della $i$-esima componente scalare.
+- Ogni colonna è la derivata parziale del campo vettoriale $\mathbf{v}$ lungo la coordinata $j$-esima.
 ##### Approssimazione lineare
 Come la derivata prima in 1D rappresenta la variazione lineare (i.e., sviluppo di Taylor al primo ordine) della funzione, la matrice Jacobiana corrisponde alla variazione lineare di un campo vettoriale: $\underbrace{\mathbf{v}(\mathbf{x} + \delta\mathbf{x}) - \mathbf{v}(\mathbf{x})}_{\Delta \mathbf{v} = \text{variazione del vettore}} \approx J_{\mathbf{v}}(\mathbf{x})\,\delta\mathbf{x}$, cioè a causa di un piccolo spostamento $\delta \mathbf{x}$ si registra una variazione del campo di $\Delta \mathbf{v}$, espressa da $J_{\mathbf{v}}(\mathbf{x})$.
 # Matrice hessiana

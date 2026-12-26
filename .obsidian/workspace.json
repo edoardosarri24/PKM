@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d28ea4680ebe03d9",
+        "id": "e3c2abdb51c63538",
         "type": "tabs",
         "children": [
           {
-            "id": "39cc39594dc6b4cc",
+            "id": "dd389e7fcdc412a7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "matematica/equazioni differenziali/problema differenziale.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "problema differenziale"
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -32,11 +27,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8d464a089bdfc363",
+        "id": "af93738436c9f870",
         "type": "tabs",
         "children": [
           {
-            "id": "fc91d6136d8be2b9",
+            "id": "0486608da91a2ad4",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -94,7 +89,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "EDO e PDE.md",
+                "file": "varie/EDO e PDE.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,37 +134,40 @@
       "audio-recorder:Avvia/ferma registrazione": false
     }
   },
-  "active": "39cc39594dc6b4cc",
+  "active": "dd389e7fcdc412a7",
   "lastOpenFiles": [
-    "machine laerning/physics informed machine learning.md",
-    "matematica/equazioni differenziali/problema differenziale.md",
-    "matematica/equazioni differenziali/equazione differenziale.md",
-    "matematica/equazioni differenziali/operatori vettoriali.md",
-    "matematica/campo.md",
-    "matematica/equazioni differenziali/ODE.md",
-    "matematica/equazioni differenziali/PDE.md",
-    "EDO e PDE.md",
-    "matematica/equazioni differenziali",
-    "matematica/legge di potenza.md",
-    "matematica/coefficiente binomiale.md",
-    "matematica/Algebra lineare.md",
-    "machine laerning/multi-task learning/multi-task learning.md",
-    "corso_di_modellazione_bayesiana_e_incertezza_nel_deep_learning.md",
-    "machine laerning/Deep learning/CNN/Convolutional neural network.md",
-    "machine laerning/multi-task learning/grad norm.md",
+    "ricerca/technology readiness level.md",
+    "varie/DTW.md",
+    "ricerca/presentazioni.md",
+    "varie/Report sul Technology Readiness Level (TRL) - Google Gemini 1.html",
+    "varie/Report sul Technology Readiness Level (TRL) - Google Gemini.html",
+    "varie/Decision e matching theory/Matching theory.md",
+    "varie/Decision e matching theory/Decision e matching theory.md",
+    "varie/Decision e matching theory/Cooperative game theroy.md",
+    "varie/coefficiente di determinazione lineare.md",
+    "varie/correlazione.md",
+    "varie/todo_loss.md",
+    "varie/EDO e PDE.md",
+    "ricerca",
+    "varie/soft DTW.md",
+    "machine laerning/loss/condizionamento.md",
+    "machine laerning/loss/loss function.md",
+    "machine laerning/loss/DILATE.md",
     "machine laerning/multi-task learning/PCGrad.md",
     "machine laerning/multi-task learning/omoscehdastic weight.md",
+    "machine laerning/multi-task learning/multi-task learning.md",
+    "machine laerning/regolarizzazione/data aumentation/data augmentation.md",
+    "machine laerning/regolarizzazione/data aumentation/learning-based methods.md",
+    "machine laerning/regolarizzazione/data aumentation/time series.md",
+    "machine laerning/normalizzazione.md",
     "machine laerning/uncertanty.md",
-    "machine laerning/loss/loss function.md",
+    "varie/ISO TS 18571.md",
+    "varie/CORA.md",
+    "matematica/campo.md",
+    "machine laerning/backpropagation.md",
+    "matematica/equazioni differenziali",
     "machine laerning/file/PIML scenario.png",
     "machine laerning/multi-task learning",
-    "machine laerning/Deep learning/Self-supervised learning/Spatial contetx prediction.md",
-    "machine laerning/Deep learning/Self-supervised learning/Semantica dall'arco temporale.md",
-    "machine laerning/Deep learning/Self-supervised learning/Image Quality Assessment (IQA).md",
-    "machine laerning/Deep learning/Self-supervised learning/Self supervised learning.md",
-    "multiagent system/multi objective MAS/multi obiettivo in MAS.md",
-    "multiagent system/multi objective MAS/coordination/task.md",
-    "Software Engineering/empirical SE/empirical vs rationalist.md",
     "machine laerning/loss",
     "varie/file/ISO 18571.png",
     "varie/file",
@@ -182,11 +180,8 @@
     "matematica/statistica/distribuzioni/file/PDF Laplace_distribution_pdf.png",
     "varie",
     "machine laerning/metriche",
-    "machine laerning/regolarizzazione/data aumentation",
     "modelli formali/OMG/Unified Modeling languages/File/Activity diagram - Dati.png",
     "modelli formali/OMG/Unified Modeling languages/File/Sequence diagram - alt e opt.png",
-    "risorse/paper/real time/a survey of probabilistic timing analysis techniques for real-time systems.pdf",
-    "risorse/paper/real time/critical instant for Probabilistic timing uarantees refuted and revisited.pdf.pdf",
     "Senza nome.canvas"
   ]
 }

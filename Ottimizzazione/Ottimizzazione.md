@@ -8,9 +8,9 @@ Lo scopo è trovare $x^*=\displaystyle\min_{x\in S}f(x)$.
 # Compatti
 Sia $f:S\subseteq\mathcal{R^n}\to\mathcal{R}$.
 - Weiestrass
-	Se $f$ è continua con $S$ [compatto](Ottimizzazione.md#Definizioni#Insieme%20compatto) $\Rightarrow$ $f$ ammette minimo globale.
-- Se $f$ ha un [insieme di livello](Ottimizzazione.md#Insieme%20di%20livello) compatto $\Rightarrow$ $f$ ammette minimo globale.
-- $f$ [coerciva](Ottimizzazione.md#Funzione%20coerciva) $\Leftrightarrow$ Ha tutti gli insieme di livello compatti.
+	Se $f$ è continua con $S$ [compatto](Ottimizzazione/Ottimizzazione.md#Definizioni#Insieme%20compatto) $\Rightarrow$ $f$ ammette minimo globale.
+- Se $f$ ha un [insieme di livello](Ottimizzazione/Ottimizzazione.md#Insieme%20di%20livello) compatto $\Rightarrow$ $f$ ammette minimo globale.
+- $f$ [coerciva](Ottimizzazione/Ottimizzazione.md#Funzione%20coerciva) $\Leftrightarrow$ Ha tutti gli insieme di livello compatti.
 	Da questa si ha $f$ coerciva $\Rightarrow$ $f$ ammette minimo globale.
 # Convessi
 Sia $f:S\subseteq\mathcal{R^n}\to\mathcal{R}$.

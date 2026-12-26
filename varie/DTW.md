@@ -1,4 +1,4 @@
-Il Dinamic Time Warping è un algoritmo che ha l'obiettivo di allineare due time series e calcolarne il residuo, cioè la distanza dopo che le due time series sono allineate nel modo ottimo.
+Il Dinamic Time Warping è un algoritmo che ha l'obiettivo di allineare due time series e calcolarne il residuo, cioè un costo dovuto all'allineamento che esprimen la fatica che si è dovuta fare.
 Ci sono anche altre tecniche che non si basano sulla geometria della curve, come ad esempio tecniche basate su variabili latenti e/o assunzioni markoviane.
 ##### Non linearità
 Un warping lineari è uno sfasamento temporale dove il rapporto di scala tra le due serie è mantenuto sempre costante: A procede di due campioni alla volta, mentre B di solo uno.
@@ -15,10 +15,9 @@ Sono date due serie temporali $A = a_1, \dots, a_I$ e $B = b_1, \dots, b_J$. L'a
 ##### Funzione di costo
 Si definisce una funzione di costo $E(F) = \sum_{k=1}^{K} d(c(k)) \cdot w(k)$ che misura la bontà del warping $F$: è nulla quando $F$ compensa le differenze temporali in modo ottimo; il residuo rappresenta la distanza tra $A$ e $B$ al netto dello sfasamento.
 ##### Passi
-L'algoritmo si basa sulla [dinamic programming](Software%20Engineering/coding/dinamic%20programming.md).
 - Si deve costruire una matrice $I\times J$ e in posizione $(i,j)$ si pone la distanza locale $d(i, j) = \|a_i - b_j\|$ che misura la differenza tra i vettori agli istanti $i$ e $j$.
 - Si deve trovare il percorso minimo da $(1,1)$ a $(I,J)$ attraversando la griglia.
-- Per calcolare il costo cumulato nella casella $(i,j)$, basta guardare alle tre caselle precedenti ammissibili $(i-1, j-1)$, $(i-1, j)$ e $(i, j-1)$ e scegliere il minimo costo cumulato e sommare il contributo locale pesato.
+- Per calcolare il costo cumulato nella casella $(i,j)$, basta guardare alle tre caselle precedenti ammissibili $(i-1, j-1)$, $(i-1, j)$ e $(i, j-1)$ (i.e., si usa la [dinamic programming](Software%20Engineering/coding/dinamic%20programming.md)) e scegliere il minimo costo cumulato e sommare il contributo locale pesato.
 ##### Risultato
 Alla fine avrò un percorso da $(1,1)$ a $(I,J)$: ogni volta che non mi sono mosso in diagonale ho eseguito l'operazione di warping, comprimendo una delle due serie.
 Il fatto che in istanti di tempo $k$ diversi (e.g., $k_{5}$ e $k_{12}$) mi possa muovere in direzioni diverse è il risultato della non linearità: applico una scala diversa in istanti di tempo diversi.
@@ -28,12 +27,12 @@ L'algoritmo DTW impone determinati vincoli:
 	Il tempo non può tornare indietro. Questo vuol dire che nella tebella ci possiamo muovere solo a destra, in basso o in diagone in basso a destra.
 - Continuità
 	Non si possono fare passi più lunghi di una cella.
-- Adjustment Window 
+- Banda di Sakoe-Chiba
 	È definita come $|i(k) - j(k)| \le r$: non ci possiamo allontanare più di $r$ dalla diagonale principale $j = i$.
-	Questo modella il concetto per cui uno stesso evento può avvenire un po' più lentamente o più velocemente, ma non in momenti completamente sfasati (e.g., evita di allineare parti inizio-fine che non hanno senso).
+	Si tratta di un vincolo globale che modella il concetto per cui uno stesso evento può avvenire un po' più lentamente o più velocemente, ma non in momenti completamente sfasati (e.g., evita di allineare parti inizio-fine che non hanno senso).
 - Slope Constraint
 	Limita la pendenza locale del percorso: non possiamo fare troppi passi consecutivi lungo un solo asse.
-	Questo modella il concetto per cui non possiamo "accelerare" o "fermare" troppo una serie rispetto all'altra, perché finiremmo per deformare eccessivamente un evento
+	Si tratta di un vincolo locale che modella il concetto per cui non possiamo "accelerare" o "fermare" troppo una serie rispetto all'altra, perché finiremmo per deformare eccessivamente un evento
 # Conseguenze
 Possiamo capire come le due serie sono allineate o hanno una forma simile osservando:
 - $A^*$ sulla diagonale $\implies$ Non c'è sfasamento temporale, cioè il tempo è giusto ma non l'altezza dei valori.

@@ -9,7 +9,7 @@ Data una funzione $u:\Omega\subseteq \mathbb{R}^d\to\mathbb{R}$ che prende un ve
 Dopo l'utilizzo, il vettore che si ottiene è il vettore che punta nella direzione di massima salita della funzione $u$ a cui si applica il gradiente.
 # Divergenza
 La divergenza è l'operatore $\nabla \cdot : C^1(\Omega, \mathbb{R}^d) \to C^0(\Omega, \mathbb{R})$: il dominio è un [campo vettoriale](campo.md#Vettoriale) con derivata continua; il codominio è un [campo scalare](campo.md#Scalare) continuo.
-Dato un oggetto $\mathbf{v} : \Omega \to \mathbb{R}^d$, la divergenza è definita come $\operatorname{div}(\mathbf{v}) =\nabla \cdot \mathbf{v} = \sum_{i=1}^{d} \frac{\partial v_i}{\partial x_i}$, cioè come la somma della diagonale della [matrice Jacobiana](campo.md#Matrice%20Jacobiana).
+Dato un oggetto $\mathbf{v} : \Omega \to \mathbb{R}^d$, la divergenza è definita come $\operatorname{div}(\mathbf{v}) =\nabla \cdot \mathbf{v} = \sum_{i=1}^{d} \frac{\partial v_i}{\partial x_i}$, cioè come la somma della diagonale della [matrice Jacobiana](campo.md#Matrice%20Jacobiana) (i.e., la sua traccia).
 ##### Intuizione
 La divergenza ci dice di quanto è variato il volume di un solido infinitesimo posto in un punto $\mathbf{x}$ a seguito di uno spostamento $\delta \mathbf{x}$.
 Intuitivamente prendiamo un campo vettoriale in $\mathbb{R}^2$ e mettiamo un quadratino infinitesimo di area $A_0 = \Delta x\,\Delta y$ con i quattro angoli in $(x,y)$, $(x+\Delta x,y)$, $(x,y+\Delta y)$, $(x+\Delta x,y+\Delta y)$; muoviamolo in con la regola $\mathbf{x}_{\text{nuovo}} = \mathbf{x} + \mathbf{v}(\mathbf{x})\,dt$, cioè spostiamolo di $\delta \mathbf{x}$; a questo punto la divergenza ci dice come l'aria è variata:

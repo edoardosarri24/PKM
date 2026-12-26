@@ -1,4 +1,4 @@
-L'obiettivo principale del MLP è quello di approssimare funzioni complesse, mappando un input in un output. Un MLP infatti, tramite un giusto numero di unità e un singolo layer interno (c'è anche la versione deep di questo teorema) può approssimare qualunque funzione definita in un[ compatto](Ottimizzazione.md#Insieme%20compatto) con una data precisione.
+L'obiettivo principale del MLP è quello di approssimare funzioni complesse, mappando un input in un output. Un MLP infatti, tramite un giusto numero di unità e un singolo layer interno (c'è anche la versione deep di questo teorema) può approssimare qualunque funzione definita in un[ compatto](Ottimizzazione/Ottimizzazione.md#Insieme%20compatto) con una data precisione.
 Di per se un MLP è usato per scopi di classificazione, ma oggi viene usato all'interno delle [CNN](Convolutional%20neural%20network.md).
 ##### Perceptron
 Il perceptron è la prima rete neurale. È un algoritmo del 1958 usato per l'image recognition (classificatore).

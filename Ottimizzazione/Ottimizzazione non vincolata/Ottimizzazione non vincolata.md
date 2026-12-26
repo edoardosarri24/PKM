@@ -1,4 +1,4 @@
-L'ottimizzazione non vincolato è un casa particolare di [ottimizzazione](Ottimizzazione.md). Vogliamo trovare un $x^*$ tale che $\nabla f(x^*)=0$.
+L'ottimizzazione non vincolato è un casa particolare di [ottimizzazione](Ottimizzazione/Ottimizzazione.md). Vogliamo trovare un $x^*$ tale che $\nabla f(x^*)=0$.
 # Algoritmi iterativi
 L'aggiornamento della soluzione avviene tramite $x^{k+1}=x^k+S_k$, dove $S_k$ è lo spostamento.
 - [Gradient descent](Gradient%20descent.md)
