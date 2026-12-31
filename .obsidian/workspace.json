@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "e3c2abdb51c63538",
+        "id": "04cca658dc44958e",
         "type": "tabs",
         "children": [
           {
-            "id": "dd389e7fcdc412a7",
+            "id": "707a17b238bfc8e5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "distanza/sprague geers.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "Nuova scheda"
+              "title": "sprague geers"
             }
           }
         ]
@@ -134,42 +141,44 @@
       "audio-recorder:Avvia/ferma registrazione": false
     }
   },
-  "active": "dd389e7fcdc412a7",
+  "active": "707a17b238bfc8e5",
   "lastOpenFiles": [
+    "distanza/distanze di transient response.md",
+    "distanza/sprague geers.md",
+    "parallel computing/metriche.md",
+    "varie/coefficiente di determinazione lineare.md",
+    "varie/correlazione.md",
+    "varie/todo_loss.md",
+    "distanza/file",
+    "distanza/soft DTW.md",
+    "distanza/DTW.md",
+    "distanza/CORA.md",
+    "machine laerning/clustering/Distanza.md",
+    "distanza/ISO TS 18571.md",
+    "distanza",
+    "machine laerning/transfer learning.md",
+    "machine laerning/regolarizzazione/data aumentation/data augmentation.md",
     "ricerca/technology readiness level.md",
-    "varie/DTW.md",
     "ricerca/presentazioni.md",
     "varie/Report sul Technology Readiness Level (TRL) - Google Gemini 1.html",
     "varie/Report sul Technology Readiness Level (TRL) - Google Gemini.html",
     "varie/Decision e matching theory/Matching theory.md",
     "varie/Decision e matching theory/Decision e matching theory.md",
     "varie/Decision e matching theory/Cooperative game theroy.md",
-    "varie/coefficiente di determinazione lineare.md",
-    "varie/correlazione.md",
-    "varie/todo_loss.md",
     "varie/EDO e PDE.md",
     "ricerca",
-    "varie/soft DTW.md",
     "machine laerning/loss/condizionamento.md",
     "machine laerning/loss/loss function.md",
     "machine laerning/loss/DILATE.md",
     "machine laerning/multi-task learning/PCGrad.md",
     "machine laerning/multi-task learning/omoscehdastic weight.md",
     "machine laerning/multi-task learning/multi-task learning.md",
-    "machine laerning/regolarizzazione/data aumentation/data augmentation.md",
     "machine laerning/regolarizzazione/data aumentation/learning-based methods.md",
-    "machine laerning/regolarizzazione/data aumentation/time series.md",
-    "machine laerning/normalizzazione.md",
-    "machine laerning/uncertanty.md",
-    "varie/ISO TS 18571.md",
-    "varie/CORA.md",
-    "matematica/campo.md",
-    "machine laerning/backpropagation.md",
     "matematica/equazioni differenziali",
     "machine laerning/file/PIML scenario.png",
     "machine laerning/multi-task learning",
     "machine laerning/loss",
-    "varie/file/ISO 18571.png",
+    "distanza/file/ISO 18571.png",
     "varie/file",
     "machine laerning/Deep learning/CNN/File/weight regularization.png",
     "machine laerning/file/regola decision tree.png",
@@ -178,8 +187,6 @@
     "machine laerning/regolarizzazione",
     "matematica/statistica/distribuzioni/file/distribuzione binomiale.png",
     "matematica/statistica/distribuzioni/file/PDF Laplace_distribution_pdf.png",
-    "varie",
-    "machine laerning/metriche",
     "modelli formali/OMG/Unified Modeling languages/File/Activity diagram - Dati.png",
     "modelli formali/OMG/Unified Modeling languages/File/Sequence diagram - alt e opt.png",
     "Senza nome.canvas"
